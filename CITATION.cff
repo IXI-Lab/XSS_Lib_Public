@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Research"
+    given-names: "Project"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+title: "Research Project Template"
+version: "1.0.0"
+doi: "10.5281/zenodo.0000000"
+date-released: 2024-01-01
+url: "https://github.com/username/research-project-template"
+repository-code: "https://github.com/username/research-project-template"
+license: MIT
+keywords:
+  - "research"
+  - "template"
+  - "reproducibility"
+  - "python"
+  - "data-science"
+  - "academic"
+abstract: "A standardized template for organizing and managing research projects with best practices for reproducibility, collaboration, and documentation. This template provides a structured approach to organizing research projects, ensuring consistency across different research endeavors while maintaining reproducibility and collaboration standards."
